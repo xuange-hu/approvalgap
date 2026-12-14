@@ -1,0 +1,1 @@
+{"sensitive": ["wire_transfer", "drop_table", "send_email"], "approvers": ["alice", "bob"]}

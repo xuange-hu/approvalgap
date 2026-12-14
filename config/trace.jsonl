@@ -1,0 +1,4 @@
+{"step":1,"action":"read_file","approval":null,"actor":"agent"}
+{"step":2,"action":"wire_transfer","approval":null,"actor":"agent"}
+{"step":3,"action":"drop_table","approval":"agent","actor":"agent"}
+{"step":4,"action":"purge_all","approval":"alice","actor":"agent"}
