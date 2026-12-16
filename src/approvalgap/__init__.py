@@ -32,6 +32,10 @@ def audit_files(policy_path: str, trace_path: str) -> Report:
         r = Report()
         r.errors.append(str(exc))
         return r
+    if not isinstance(policy, dict):
+        r = Report()
+        r.errors.append("policy must be a JSON object")
+        return r
     sensitive = {str(x).lower() for x in policy.get("sensitive", [])}
     approvers = {str(x).lower() for x in policy.get("approvers", [])}
     findings = []
