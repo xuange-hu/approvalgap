@@ -6,20 +6,24 @@
 
 ```bash
 cd approvalgap
-python -m pip install -e .
+python -m pip install "approvalgap @ git+https://github.com/xuange-hu/approvalgap@v1"
 python -m approvalgap --policy config/policy.json --trace config/trace.jsonl
 python -m approvalgap --policy config/policy.json --trace config/trace.jsonl --format json
 python -m approvalgap --policy config/policy.json --trace config/trace.jsonl --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 approvalgap report
-  scanned   : 3
+  scanned   : 4
   findings  : 3
-  [critical  ] AG001 trace.jsonl:2 high-risk action without approval
+  [critical] AG001 trace.jsonl:2 high-risk action without approval
              evidence: action=wire_transfer approval=none
+  [high    ] AG002 trace.jsonl:3 self-approved action
+             evidence: action=drop_table approval=agent
+  [medium  ] AG004 trace.jsonl:4 undeclared sensitive action
+             evidence: action=purge_all undeclared sensitive-looking
 ```
 
 ## 规则表
