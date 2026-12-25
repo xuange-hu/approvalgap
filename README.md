@@ -1,5 +1,8 @@
 # approvalgap
 
+
+[![ci](https://github.com/xuange-hu/approvalgap/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/approvalgap/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/approvalgap/releases/tag/v1)
+
 **Agent 声明「删库、转账、发邮件要人工确认」，但真实轨迹里是不是有一次没确认就执行了？approvalgap 把声明与轨迹对账，找出那一次裸奔。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
